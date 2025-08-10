@@ -1,0 +1,217 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Marigolds — Handmade Journals & Stationery</title>
+  <meta name="description" content="Marigolds — charming handmade A5 journals, mini notebooks, sticky pads and matching pouches. Small-batch, limited-edition stationery from Kenya." />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --cream:#FFF7EA;
+      --marigold:#FFD27D;
+      --soft-yellow:#FFF3D6;
+      --warm-beige:#F6EDE6;
+      --muted:#7A6A5A;
+      --accent:#FFB07C;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial; margin:0; color:var(--muted); background:linear-gradient(180deg,var(--cream),#fff);}
+    a{color:inherit; text-decoration:none}
+    header{background:transparent; padding:18px 20px; position:sticky; top:0; z-index:20}
+    .container{max-width:var(--max-width); margin:0 auto; padding:0 20px}
+    .nav{display:flex; align-items:center; justify-content:space-between}
+    .brand{display:flex; align-items:center; gap:12px}
+    .logo{width:48px;height:48px;border-radius:10px; background:linear-gradient(135deg,var(--marigold),var(--accent)); display:flex; align-items:center; justify-content:center; color:white; font-family:Playfair Display; font-weight:700}
+    nav ul{display:flex; gap:16px; list-style:none; margin:0; padding:0; align-items:center}
+    .cta{background:var(--marigold); padding:8px 14px; border-radius:10px; font-weight:600; box-shadow:0 6px 18px rgba(255,176,124,0.15)}.hero{display:grid; grid-template-columns:1fr; gap:20px; padding:44px 0}
+.hero-inner{display:flex; flex-direction:column; gap:18px; align-items:flex-start}
+h1{font-family:Playfair Display; font-size:34px; margin:0; color:#5a3f2b}
+p.lead{margin:0; max-width:640px; line-height:1.6}
+.hero-visual{background:linear-gradient(180deg, #fff, var(--soft-yellow)); border-radius:14px; padding:20px; box-shadow:0 12px 30px rgba(95,61,33,0.06); display:flex; gap:14px; align-items:center}
+.product-card{background:white; width:120px; height:150px; border-radius:10px; padding:10px; display:flex; flex-direction:column; gap:8px; align-items:center; justify-content:center; box-shadow:0 8px 18px rgba(120,90,60,0.06)}
+.pill{background:var(--warm-beige); padding:6px 10px; border-radius:999px; font-size:13px}
+
+/* products grid */
+.section{padding:28px 0}
+.grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px}
+.card{background:white; border-radius:12px; padding:16px; box-shadow:0 8px 24px rgba(40,20,10,0.05); display:flex; flex-direction:column; gap:12px}
+.card img{width:100%; height:160px; object-fit:cover; border-radius:8px}
+.price{font-weight:700; color:#5a3f2b}
+.row{display:flex; justify-content:space-between; align-items:center}
+
+/* about */
+.about{display:flex; gap:18px; align-items:center}
+.about img{width:220px; border-radius:12px}
+
+/* contact */
+form{display:grid; gap:10px}
+input, textarea{padding:10px; border-radius:8px; border:1px solid #eee; font-family:Inter}
+button.submit{background:var(--marigold); padding:10px 12px; border-radius:10px; border:none; font-weight:600}
+
+footer{padding:28px 0; text-align:center; color:#6b5b4f}
+
+/* responsive */
+@media(min-width:800px){
+  .hero{grid-template-columns:1fr 420px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">M</div>
+        <div>
+          <div style="font-weight:700;color:#5a3f2b">Marigolds</div>
+          <div style="font-size:12px;color:#8d7b6a">Handmade Journals • Kenya</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#products">Shop</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Order</a></li>
+          <li><a class="cta" href="#products">Shop Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>  <main class="container">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="pill">Small‑batch • Limited drops</div>
+        <h1>Marigolds — journals that match your mood</h1>
+        <p class="lead">Handmade A5 journals, mini notebooks, fluorescent note pads and matching pouches — designed for everyday magic. Shop small collections and limited‑edition prints.</p>
+        <div style="display:flex; gap:12px; margin-top:6px">
+          <a class="cta" href="#products">Browse Collections</a>
+          <a href="#contact" style="padding:8px 12px; border-radius:10px; background:transparent; border:1px solid #f0e0d3">Pre‑order a set</a>
+        </div>
+      </div><aside class="hero-visual">
+    <div style="display:flex; flex-direction:column; gap:10px; align-items:center">
+      <div class="product-card"><div style="font-size:12px;color:#8d7b6a">A5 Journal</div><div style="font-weight:700; margin-top:6px">KSh 650</div></div>
+      <div class="product-card"><div style="font-size:12px;color:#8d7b6a">Mini Notebook</div><div style="font-weight:700; margin-top:6px">KSh 450</div></div>
+    </div>
+    <div style="width:6px"></div>
+    <div style="display:flex; flex-direction:column; gap:8px">
+      <div style="font-size:12px;color:#8d7b6a">Matching Pouch</div>
+      <div style="font-weight:700">KSh 450</div>
+      <div style="font-size:12px;color:#b07a4a">Limited prints</div>
+    </div>
+  </aside>
+</section>
+
+<section id="products" class="section">
+  <h2 style="font-family:Playfair Display; margin-bottom:12px; color:#5a3f2b">Featured</h2>
+  <div class="grid">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="A5 journal">
+      <div style="font-weight:700">A5 Journal — Marigold Bouquet</div>
+      <div class="row"><div class="price">KSh 650</div><button onclick="addToCart('A5 Journal — Marigold Bouquet',650)" class="cta">Add</button></div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1520975921890-7d9b3d73a5c5?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Mini notebook">
+      <div style="font-weight:700">Mini Notebook — Sweet Hearts</div>
+      <div class="row"><div class="price">KSh 450</div><button onclick="addToCart('Mini Notebook — Sweet Hearts',450)" class="cta">Add</button></div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1567016432779-3cfcb9d55a5b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Sticky pads">
+      <div style="font-weight:700">Fluorescent Sticky Pads — 3 pack</div>
+      <div class="row"><div class="price">KSh 300</div><button onclick="addToCart('Fluorescent Sticky Pads — 3 pack',300)" class="cta">Add</button></div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Pouch">
+      <div style="font-weight:700">Matching Pouch — Heart Print</div>
+      <div class="row"><div class="price">KSh 450</div><button onclick="addToCart('Matching Pouch — Heart Print',450)" class="cta">Add</button></div>
+    </article>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2 style="font-family:Playfair Display; color:#5a3f2b">About Marigolds</h2>
+  <div class="about" style="margin-top:12px">
+    <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="crafting" />
+    <div>
+      <p style="margin-top:0">Marigolds is a small‑batch stationery brand making journals, mini notebooks and matching accessories. Each drop is limited — made with love and attention to detail. Based in Kenya, we celebrate simple pleasures: a good pen, pretty paper and a little floral charm.</p>
+      <p style="margin:0">Want to collab or stock our products? Email us at <a href="mailto:hello@marigolds.example">hello@marigolds.example</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2 style="font-family:Playfair Display; color:#5a3f2b">Place an order / Pre‑order</h2>
+  <p style="margin-top:6px">Use the form below or message us on WhatsApp for faster response.</p>
+  <form onsubmit="handleOrder(event)">
+    <input id="name" placeholder="Your name" required />
+    <input id="email" type="email" placeholder="Email or WhatsApp number" required />
+    <textarea id="message" rows="4" placeholder="What would you like to order? (e.g. 2 A5 sets, 5 mini + pouches)" required></textarea>
+    <button class="submit" type="submit">Send order</button>
+  </form>
+  <div style="margin-top:12px">Or message: <a href="https://wa.me/254700000000" target="_blank">WhatsApp</a></div>
+</section>
+
+<section class="section">
+  <h2 style="font-family:Playfair Display; color:#5a3f2b">Cart</h2>
+  <div id="cart" style="margin-top:10px">Your cart is empty.</div>
+</section>
+
+  </main>  <footer>
+    <div class="container">
+      <div style="display:flex; justify-content:center; gap:12px; align-items:center; margin-bottom:8px">
+        <a href="#">Instagram</a> • <a href="#">TikTok</a> • <a href="#">WhatsApp</a>
+      </div>
+      <div style="font-size:13px">© Marigolds — handmade stationery. Made with ♡ in Kenya.</div>
+    </div>
+  </footer>  <script>
+    // Simple cart stored in localStorage
+    const CART_KEY = 'marigolds_cart_v1';
+    function getCart(){
+      try{ return JSON.parse(localStorage.getItem(CART_KEY)) || [] }catch(e){return[]}
+    }
+    function saveCart(c){ localStorage.setItem(CART_KEY, JSON.stringify(c)) }
+    function renderCart(){
+      const c = getCart();
+      const el = document.getElementById('cart');
+      if(c.length===0){ el.innerHTML='Your cart is empty.'; return }
+      let html = '<ul style="list-style:none;padding:0;margin:0">';
+      let total=0;
+      c.forEach((it,idx)=>{ html += `<li style="padding:8px 0;border-bottom:1px dashed #eee;display:flex;justify-content:space-between"><div>${it.name} x ${it.qty}</div><div>KSh ${it.qty*it.price}</div></li>`; total += it.qty*it.price });
+      html += `</ul><div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center"><strong>Total: KSh ${total}</strong><button class="cta" onclick="checkout()">Checkout</button></div>`;
+      el.innerHTML = html;
+    }
+    function addToCart(name, price){
+      const c = getCart();
+      const found = c.find(x=>x.name===name);
+      if(found){ found.qty += 1 } else { c.push({name,price,qty:1}) }
+      saveCart(c); renderCart();
+      alert('Added to cart — open the Order section to send your order.');
+    }
+    function checkout(){
+      const c = getCart();
+      if(c.length===0){ alert('Cart empty'); return }
+      const text = c.map(i=>`${i.qty} x ${i.name} (KSh ${i.price})`).join('\n');
+      const total = c.reduce((s,i)=>s+i.qty*i.price,0);
+      const msg = `Order from Marigolds:%0A${text}%0A%0ATotal: KSh ${total}%0A%0AName:%0AContact:`;
+      window.open('https://wa.me/254700000000?text='+msg, '_blank');
+    }
+
+    function handleOrder(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if(!name||!email||!message) return alert('Please fill all fields');
+      const body = `Name: ${name}%0AContact: ${email}%0AOrder: ${message}`;
+      window.open('https://wa.me/254700000000?text='+body, '_blank');
+    }
+
+    // initial render
+    renderCart();
+  </script></body>
+</html>
